@@ -1,0 +1,160 @@
+.navbar{
+            background-color: greenyellow;
+            padding: 15px 30px;
+        }
+        .nav-menu{
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+        .nav-link{
+            color: blue;
+            text-decoration: none;
+            font-size: 20px;
+            font-family: cursive;
+        }
+        .nav-link:hover{
+            background-color: paleturquoise;
+            color: red;
+            padding: 10px 15px;
+            border-radius: 10px;
+        }
+        .signup-btn {
+            background-color: orangered;
+            color: white;
+            font-size: 20px;
+            font-family: MathJax_Caligraphic;
+            border-radius: 10px;
+        }
+         .navbar{
+            background-color: greenyellow;
+            padding: 15px 30px;
+        }
+        .nav-menu{
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+        .nav-link{
+            color: blue;
+            text-decoration: none;
+            font-size: 20px;
+            font-family: cursive;
+        }
+        .nav-link:hover{
+            background-color: paleturquoise;
+            color: red;
+            padding: 10px 15px;
+            border-radius: 10px;
+        }
+        .signup-btn {
+            background-color: orangered;
+            color: white;
+            font-size: 20px;
+            font-family: MathJax_Caligraphic;
+            border-radius: 10px;
+        }
+        main{
+            background-color: navajowhite;
+            padding:20px;
+            margin: 20px auto;
+            max-width: 1000px;
+
+        }
+        h1{
+            font-family: "URW Bookman";
+            font-size: 30px;
+            font-weight: bold;
+            color: blue;
+            margin-bottom: 20px;
+            text-decoration: underline;
+        }
+        .hero-image{
+            background-image: url("assets/images/university-hospital-ulm-1366019_1920.jpg");
+            background-size: cover;
+            background-position: center;
+            height: 440px;
+            border-radius: 10px;
+        }
+        .hero-text{
+            font-family: cursive ;
+            font-weight: lighter;
+            font-size: 40px;
+            font-weight: bolder;
+            color: purple;
+            text-align: center;
+            position: relative;
+            top: 50%;
+        }
+        .content{
+            background-color: maroon;
+            text-align: center;
+            /*font-weight: lighter;*/
+            font-size: 20px;
+            color: navajowhite;
+            border-radius: 10px;
+            text-decoration: wavy;
+
+            h1{
+                font-size: 40px;
+                color: paleturquoise;
+                font-family: MathJax_Caligraphic;
+                margin-bottom: 30px;
+                border-bottom: 2px solid white;
+                padding-bottom: 5px;
+
+            }
+            }
+            body{
+                /*background-color: black;*/
+            background-image: url("assets/images/university-hospital-ulm-1366019_1920.jpg");
+            background-size: cover;
+            background-position: center;
+            height: 100%;
+            border-radius: 10px;
+            }
+            iframe{
+                width: 100%;
+                border-radius: 10px;
+            }
+            .youtube{
+                display: flex;
+                margin-right: 40px;
+                padding: 20px;
+
+            }
+            .mine{
+                padding: 20px;
+            }
+            .about-us{
+            h1{
+                font-size: 40px;
+                color: black;
+                font-family: MathJax_Caligraphic;
+                text-decoration: underline;
+                text-align: center;
+            }
+                p{
+                    font-size: 20px;
+                    color: blue;
+                    font-family: cursive;
+
+                }
+                h2{
+                    font-size: 30px;
+                    font-family: "Droid Sans Fallback";
+                    text-decoration: underline;
+                    color: maroon;
+                    text-decoration-color: blue;
+                }
+            }
+            .about{
+
+            }
+            .main{
+                max-width: 100%;
+            }
